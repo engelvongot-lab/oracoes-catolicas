@@ -18,7 +18,7 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "br.oracoes.oracoes_catolicas"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37 // flutter_local_notifications e androidx.core pedem 37+
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
