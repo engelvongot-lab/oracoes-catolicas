@@ -5,6 +5,12 @@ em português e Latim, organizadas por ocasião (ao acordar, refeições, antes 
 dormir, confissão, Missa etc.). Feito em Flutter para Android, Windows e web
 (a versão web é a usada no iPhone).
 
+## Baixar
+
+- **Android e Windows:** https://github.com/engelvongot-lab/oracoes-catolicas/releases/latest
+- **iPhone (e qualquer navegador):** https://engelvongot-lab.github.io/oracoes-catolicas/
+  — no Safari, toque em Compartilhar e em **Adicionar à Tela de Início**.
+
 ## Rodar no computador
 
 ```
