@@ -7,6 +7,9 @@ dormir, confissão, Missa etc.). Feito em Flutter para Android, Windows e web
 
 ## Baixar
 
+**Página de downloads (Android, Windows e iPhone):**
+https://engelvongot-lab.github.io/oracoes-catolicas/instalar.html
+
 - **Android e Windows:** https://github.com/engelvongot-lab/oracoes-catolicas/releases/latest
 - **iPhone (e qualquer navegador):** https://engelvongot-lab.github.io/oracoes-catolicas/
   — no Safari, toque em Compartilhar e em **Adicionar à Tela de Início**.
@@ -34,8 +37,8 @@ flutter build web --release --base-href /NOME-DO-REPOSITORIO/
 O arquivo `.github/workflows/publicar.yml` faz tudo sozinho:
 
 - A cada envio para a branch `main`, a versão web é publicada no GitHub Pages.
-- Quando uma versão é marcada, é criada uma Release com o `.apk` (Android) e o
-  `.zip` (Windows):
+- Quando uma versão é marcada, é criada uma Release com o `.apk` (Android), o
+  instalador `.exe` (Inno Setup, `windows/installer.iss`) e o `.zip` portátil (Windows):
 
 ```
 git tag v1.0.0
