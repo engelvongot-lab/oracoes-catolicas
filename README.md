@@ -25,16 +25,17 @@ flutter build web --release --base-href /NOME-DO-REPOSITORIO/
 
 ## Distribuir pelo GitHub
 
-O arquivo `.github/workflows/publicar.yml` faz tudo sozinho quando uma versão
-é marcada:
+O arquivo `.github/workflows/publicar.yml` faz tudo sozinho:
+
+- A cada envio para a branch `main`, a versão web é publicada no GitHub Pages.
+- Quando uma versão é marcada, é criada uma Release com o `.apk` (Android) e o
+  `.zip` (Windows):
 
 ```
 git tag v1.0.0
 git push origin v1.0.0
 ```
-
-Isso cria uma Release com o `.apk` (Android) e o `.zip` (Windows) e publica a
-versão web no GitHub Pages. Antes da primeira vez, em **Settings > Pages** do
+ Antes da primeira vez, em **Settings > Pages** do
 repositório, escolha **Source: GitHub Actions**. O GitHub Pages em repositório
 privado só funciona em planos pagos; em repositório público é gratuito.
 

@@ -1,12 +1,11 @@
-# Gera os instaladores e a versão web sempre que uma tag "v*" (ex.: v1.0.0) for enviada ao GitHub.
-# - Android: .apk anexado à Release
-# - Windows: .zip anexado à Release
-# - Web (para iPhone): publicada no GitHub Pages
+# - Tag "v*" (ex.: v1.0.0): gera a Release com o .apk (Android) e o .zip (Windows)
+# - Envio para a branch main: publica a versão web (para iPhone) no GitHub Pages
 name: Publicar versão
 
 on:
   push:
     tags: ['v*']
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -16,20 +15,21 @@ permissions:
 
 jobs:
   android:
+    if: startsWith(github.ref, 'refs/tags/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: '17' }
+        with: { distribution: temurin, java-version: '21' }
       - uses: subosito/flutter-action@v2
         with: { channel: stable, cache: true }
       - run: flutter build apk --release
       - run: mv build/app/outputs/flutter-apk/app-release.apk oracoes-catolicas.apk
       - uses: softprops/action-gh-release@v2
-        if: startsWith(github.ref, 'refs/tags/')
         with: { files: oracoes-catolicas.apk }
 
   windows:
+    if: startsWith(github.ref, 'refs/tags/')
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -38,10 +38,10 @@ jobs:
       - run: flutter build windows --release
       - run: Compress-Archive -Path build\windows\x64\runner\Release\* -DestinationPath oracoes-catolicas-windows.zip
       - uses: softprops/action-gh-release@v2
-        if: startsWith(github.ref, 'refs/tags/')
         with: { files: oracoes-catolicas-windows.zip }
 
   web:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
