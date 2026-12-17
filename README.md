@@ -48,6 +48,15 @@ privado só funciona em planos pagos; em repositório público é gratuito.
 No iPhone: abrir o endereço do GitHub Pages no Safari, tocar em Compartilhar e
 em **Adicionar à Tela de Início**.
 
+## Chave de assinatura do Android
+
+O APK é assinado com uma chave fixa, para que cada versão nova possa ser
+instalada por cima da anterior. A chave fica só no computador do responsável
+(guarde uma cópia de segurança dela e da senha: sem elas não é possível
+publicar atualizações) e chega ao GitHub Actions por dois segredos do
+repositório: `KEYSTORE_BASE64` (o arquivo .jks em base64) e
+`KEYSTORE_PASSWORD`. O apelido (alias) da chave é `oracoes`.
+
 ## Onde ficam as orações
 
 - `assets/data/oracoes.json`: cada oração tem `id`, `titulo` e `texto` (com
