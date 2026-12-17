@@ -1,0 +1,71 @@
+# Orações Católicas
+
+App gratuito, sem anúncios e que funciona sem internet, com orações católicas
+em português e Latim, organizadas por ocasião (ao acordar, refeições, antes de
+dormir, confissão, Missa etc.). Feito em Flutter para Android, Windows e web
+(a versão web é a usada no iPhone).
+
+## Rodar no computador
+
+```
+flutter pub get
+flutter run -d windows      # app do Windows
+flutter run -d chrome       # versão web
+flutter run                 # celular Android conectado por cabo
+flutter test                # testes
+```
+
+## Gerar os instaladores manualmente
+
+```
+flutter build apk --release        # build/app/outputs/flutter-apk/app-release.apk
+flutter build windows --release    # pasta build/windows/x64/runner/Release
+flutter build web --release --base-href /NOME-DO-REPOSITORIO/
+```
+
+## Distribuir pelo GitHub
+
+O arquivo `.github/workflows/publicar.yml` faz tudo sozinho quando uma versão
+é marcada:
+
+```
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+Isso cria uma Release com o `.apk` (Android) e o `.zip` (Windows) e publica a
+versão web no GitHub Pages. Antes da primeira vez, em **Settings > Pages** do
+repositório, escolha **Source: GitHub Actions**. O GitHub Pages em repositório
+privado só funciona em planos pagos; em repositório público é gratuito.
+
+No iPhone: abrir o endereço do GitHub Pages no Safari, tocar em Compartilhar e
+em **Adicionar à Tela de Início**.
+
+## Onde ficam as orações
+
+- `assets/data/oracoes.json`: cada oração tem `id`, `titulo` e `texto` (com
+  `pt` e `la`; `la` vazio quando não há versão latina), `categorias`,
+  `tempos` (advento, natal, quaresma, pascoa, pentecostes, comum), `nota`,
+  `fonte` e `tipo` (`oracao` ou `guia`).
+- `assets/data/categorias.json`: nome, descrição, ícone e horário em que a
+  categoria aparece como sugestão na tela inicial.
+
+Para incluir uma oração, basta acrescentar um item no JSON. Use apenas textos
+tradicionais (domínio público) ou com autorização, e registre a origem em
+`fonte`.
+
+## Leitura em voz alta
+
+Usa as vozes do próprio sistema (pacote `flutter_tts`). O Latim é lido com a
+voz italiana, depois de uma adaptação da grafia para a pronúncia eclesiástica
+(`lib/leitor.dart`). Se a voz não funcionar no Windows, instale as vozes em
+Configurações > Hora e idioma > Fala.
+
+## Organização do código
+
+- `lib/main.dart`: início do app e tema
+- `lib/modelos.dart`: leitura do JSON e busca
+- `lib/estado.dart`: favoritos e preferências
+- `lib/leitor.dart`: leitura em voz alta
+- `lib/liturgia.dart`: cálculo do tempo litúrgico
+- `lib/telas/`: telas do app

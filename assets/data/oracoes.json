@@ -1,0 +1,928 @@
+{
+ "versao": 1,
+ "oracoes": [
+  {
+   "id": "sinal-da-cruz",
+   "titulo": {
+    "pt": "Sinal da Cruz",
+    "la": "Signum Crucis"
+   },
+   "texto": {
+    "pt": "Em nome do Pai e do Filho e do Espírito Santo. Amém.",
+    "la": "In nomine Patris, et Filii, et Spiritus Sancti. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "ao-acordar",
+    "antes-refeicoes",
+    "depois-refeicoes",
+    "antes-dormir"
+   ],
+   "tempos": [],
+   "nota": "Traça-se a cruz levando a mão direita à testa, ao peito, ao ombro esquerdo e ao ombro direito.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "persignar-se",
+   "titulo": {
+    "pt": "Persignar-se",
+    "la": "Per signum Crucis"
+   },
+   "texto": {
+    "pt": "Pelo sinal da Santa Cruz,\nlivrai-nos, Deus, Nosso Senhor,\ndos nossos inimigos.\nEm nome do Pai e do Filho e do Espírito Santo. Amém.",
+    "la": "Per signum Crucis\nde inimicis nostris\nlibera nos, Deus noster.\nIn nomine Patris, et Filii, et Spiritus Sancti. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "ao-acordar"
+   ],
+   "tempos": [],
+   "nota": "Com o polegar, traçam-se três pequenas cruzes: na testa, na boca e no peito; depois faz-se o Sinal da Cruz.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "pai-nosso",
+   "titulo": {
+    "pt": "Pai Nosso",
+    "la": "Pater Noster"
+   },
+   "texto": {
+    "pt": "Pai nosso, que estais nos céus,\nsantificado seja o vosso nome;\nvenha a nós o vosso reino;\nseja feita a vossa vontade,\nassim na terra como no céu.\nO pão nosso de cada dia nos dai hoje;\nperdoai-nos as nossas ofensas,\nassim como nós perdoamos\na quem nos tem ofendido;\ne não nos deixeis cair em tentação,\nmas livrai-nos do mal. Amém.",
+    "la": "Pater noster, qui es in caelis,\nsanctificetur nomen tuum.\nAdveniat regnum tuum.\nFiat voluntas tua,\nsicut in caelo et in terra.\nPanem nostrum quotidianum da nobis hodie,\net dimitte nobis debita nostra,\nsicut et nos dimittimus debitoribus nostris.\nEt ne nos inducas in tentationem,\nsed libera nos a malo. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "ao-acordar",
+    "antes-refeicoes",
+    "depois-refeicoes",
+    "antes-dormir",
+    "terco-devocoes"
+   ],
+   "tempos": [],
+   "nota": "A oração que o próprio Jesus ensinou aos discípulos (Mt 6,9-13).",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "ave-maria",
+   "titulo": {
+    "pt": "Ave Maria",
+    "la": "Ave Maria"
+   },
+   "texto": {
+    "pt": "Ave Maria, cheia de graça,\no Senhor é convosco;\nbendita sois vós entre as mulheres,\ne bendito é o fruto do vosso ventre, Jesus.\nSanta Maria, Mãe de Deus,\nrogai por nós, pecadores,\nagora e na hora da nossa morte. Amém.",
+    "la": "Ave Maria, gratia plena,\nDominus tecum.\nBenedicta tu in mulieribus,\net benedictus fructus ventris tui, Iesus.\nSancta Maria, Mater Dei,\nora pro nobis peccatoribus,\nnunc et in hora mortis nostrae. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "nossa-senhora",
+    "ao-acordar",
+    "antes-dormir",
+    "terco-devocoes"
+   ],
+   "tempos": [],
+   "nota": "A primeira parte reúne as palavras do Anjo Gabriel e de Santa Isabel (Lc 1,28.42).",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "gloria",
+   "titulo": {
+    "pt": "Glória ao Pai",
+    "la": "Gloria Patri"
+   },
+   "texto": {
+    "pt": "Glória ao Pai e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre,\ne por todos os séculos dos séculos. Amém.",
+    "la": "Gloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc et semper,\net in saecula saeculorum. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "agradecimento-louvor",
+    "terco-devocoes"
+   ],
+   "tempos": [],
+   "nota": "",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "credo-apostolos",
+   "titulo": {
+    "pt": "Creio (Símbolo dos Apóstolos)",
+    "la": "Symbolum Apostolorum"
+   },
+   "texto": {
+    "pt": "Creio em Deus Pai todo-poderoso,\nCriador do céu e da terra;\ne em Jesus Cristo, seu único Filho, Nosso Senhor,\nque foi concebido pelo poder do Espírito Santo;\nnasceu da Virgem Maria;\npadeceu sob Pôncio Pilatos,\nfoi crucificado, morto e sepultado;\ndesceu à mansão dos mortos;\nressuscitou ao terceiro dia;\nsubiu aos céus,\nestá sentado à direita de Deus Pai todo-poderoso,\ndonde há de vir a julgar os vivos e os mortos.\nCreio no Espírito Santo,\nna santa Igreja Católica,\nna comunhão dos santos,\nna remissão dos pecados,\nna ressurreição da carne,\nna vida eterna. Amém.",
+    "la": "Credo in Deum Patrem omnipotentem,\nCreatorem caeli et terrae.\nEt in Iesum Christum, Filium eius unicum, Dominum nostrum,\nqui conceptus est de Spiritu Sancto,\nnatus ex Maria Virgine,\npassus sub Pontio Pilato,\ncrucifixus, mortuus, et sepultus,\ndescendit ad inferos,\ntertia die resurrexit a mortuis,\nascendit ad caelos,\nsedet ad dexteram Dei Patris omnipotentis,\ninde venturus est iudicare vivos et mortuos.\nCredo in Spiritum Sanctum,\nsanctam Ecclesiam catholicam,\nsanctorum communionem,\nremissionem peccatorum,\ncarnis resurrectionem,\nvitam aeternam. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "terco-devocoes"
+   ],
+   "tempos": [],
+   "nota": "Resumo da fé recebida dos Apóstolos. É rezado no início do Terço.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "credo-niceno",
+   "titulo": {
+    "pt": "Creio (Símbolo Niceno-Constantinopolitano)",
+    "la": "Symbolum Nicaenum"
+   },
+   "texto": {
+    "pt": "Creio em um só Deus, Pai todo-poderoso,\nCriador do céu e da terra,\nde todas as coisas visíveis e invisíveis.\nCreio em um só Senhor, Jesus Cristo,\nFilho Unigênito de Deus,\nnascido do Pai antes de todos os séculos:\nDeus de Deus, luz da luz,\nDeus verdadeiro de Deus verdadeiro;\ngerado, não criado, consubstancial ao Pai.\nPor ele todas as coisas foram feitas.\nE por nós, homens, e para nossa salvação,\ndesceu dos céus:\ne se encarnou pelo Espírito Santo,\nno seio da Virgem Maria,\ne se fez homem.\nTambém por nós foi crucificado sob Pôncio Pilatos;\npadeceu e foi sepultado.\nRessuscitou ao terceiro dia,\nconforme as Escrituras,\ne subiu aos céus,\nonde está sentado à direita do Pai.\nE de novo há de vir, em sua glória,\npara julgar os vivos e os mortos;\ne o seu reino não terá fim.\nCreio no Espírito Santo, Senhor que dá a vida,\ne procede do Pai e do Filho;\ne com o Pai e o Filho é adorado e glorificado:\nele que falou pelos profetas.\nCreio na Igreja, una, santa, católica e apostólica.\nProfesso um só batismo para remissão dos pecados.\nE espero a ressurreição dos mortos\ne a vida do mundo que há de vir. Amém.",
+    "la": "Credo in unum Deum,\nPatrem omnipotentem,\nfactorem caeli et terrae,\nvisibilium omnium et invisibilium.\nEt in unum Dominum Iesum Christum,\nFilium Dei unigenitum,\net ex Patre natum ante omnia saecula.\nDeum de Deo, lumen de lumine,\nDeum verum de Deo vero,\ngenitum, non factum, consubstantialem Patri:\nper quem omnia facta sunt.\nQui propter nos homines et propter nostram salutem\ndescendit de caelis.\nEt incarnatus est de Spiritu Sancto\nex Maria Virgine,\net homo factus est.\nCrucifixus etiam pro nobis sub Pontio Pilato;\npassus et sepultus est,\net resurrexit tertia die,\nsecundum Scripturas,\net ascendit in caelum,\nsedet ad dexteram Patris.\nEt iterum venturus est cum gloria,\niudicare vivos et mortuos,\ncuius regni non erit finis.\nEt in Spiritum Sanctum, Dominum et vivificantem,\nqui ex Patre Filioque procedit.\nQui cum Patre et Filio simul adoratur et conglorificatur:\nqui locutus est per prophetas.\nEt unam, sanctam, catholicam et apostolicam Ecclesiam.\nConfiteor unum baptisma in remissionem peccatorum.\nEt exspecto resurrectionem mortuorum,\net vitam venturi saeculi. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "missa-comunhao"
+   ],
+   "tempos": [],
+   "nota": "Profissão de fé dos Concílios de Niceia (325) e Constantinopla (381), rezada na Missa dominical.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "vinde-espirito-santo",
+   "titulo": {
+    "pt": "Vinde, Espírito Santo",
+    "la": "Veni, Sancte Spiritus"
+   },
+   "texto": {
+    "pt": "Vinde, Espírito Santo,\nenchei os corações dos vossos fiéis\ne acendei neles o fogo do vosso amor.\nV. Enviai o vosso Espírito e tudo será criado.\nR. E renovareis a face da terra.\nOremos: Ó Deus, que instruístes os corações dos vossos fiéis\ncom a luz do Espírito Santo,\nconcedei-nos, no mesmo Espírito, saber o que é reto\ne gozar sempre da sua consolação.\nPor Cristo, Nosso Senhor. Amém.",
+    "la": "Veni, Sancte Spiritus,\nreple tuorum corda fidelium,\net tui amoris in eis ignem accende.\nV. Emitte Spiritum tuum et creabuntur.\nR. Et renovabis faciem terrae.\nOremus. Deus, qui corda fidelium\nSancti Spiritus illustratione docuisti,\nda nobis in eodem Spiritu recta sapere,\net de eius semper consolatione gaudere.\nPer Christum Dominum nostrum. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "ao-acordar",
+    "durante-dia",
+    "tempos-liturgicos",
+    "igreja-mundo"
+   ],
+   "tempos": [
+    "pentecostes"
+   ],
+   "nota": "Boa para rezar antes de começar qualquer atividade, pedindo as luzes do Espírito Santo.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "atos-teologais",
+   "titulo": {
+    "pt": "Atos de Fé, Esperança e Caridade",
+    "la": "Actus Fidei, Spei et Caritatis"
+   },
+   "texto": {
+    "pt": "Ato de Fé\nSenhor Deus, creio firmemente e confesso\ntodas e cada uma das verdades que a santa Igreja Católica propõe,\nporque vós as revelastes, ó Deus,\nque sois a eterna verdade e sabedoria,\nque não pode enganar-se nem enganar-nos.\nNesta fé quero viver e morrer. Amém.\n\nAto de Esperança\nSenhor Deus, espero, por vossa graça,\no perdão de todos os meus pecados\ne, depois desta vida, alcançar a felicidade eterna,\nporque vós o prometestes,\nvós que sois infinitamente poderoso, fiel, bondoso e misericordioso.\nNesta esperança quero viver e morrer. Amém.\n\nAto de Caridade\nSenhor Deus, eu vos amo sobre todas as coisas,\ne ao próximo por amor de vós,\nporque sois o sumo bem, infinito e perfeitíssimo,\ndigno de todo amor.\nNesta caridade quero viver e morrer. Amém.",
+    "la": "Actus Fidei\nDomine Deus, firma fide credo et confiteor\nomnia et singula quae sancta Ecclesia Catholica proponit,\nquia tu, Deus, ea omnia revelasti,\nqui es aeterna veritas et sapientia\nquae nec fallere nec falli potest.\nIn hac fide vivere et mori statuo. Amen.\n\nActus Spei\nDomine Deus, spero per gratiam tuam\nremissionem omnium peccatorum,\net post hanc vitam aeternam felicitatem me esse consecuturum,\nquia tu promisisti,\nqui es infinite potens, fidelis, benignus, et misericors.\nIn hac spe vivere et mori statuo. Amen.\n\nActus Caritatis\nDomine Deus, amo te super omnia\net proximum meum propter te,\nquia tu es summum, infinitum, et perfectissimum bonum,\nomni dilectione dignum.\nIn hac caritate vivere et mori statuo. Amen."
+   },
+   "categorias": [
+    "essenciais",
+    "ao-acordar",
+    "antes-dormir"
+   ],
+   "tempos": [],
+   "nota": "Fé, esperança e caridade são as três virtudes teologais, que nos unem diretamente a Deus.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "ato-contricao",
+   "titulo": {
+    "pt": "Ato de Contrição",
+    "la": "Actus Contritionis"
+   },
+   "texto": {
+    "pt": "Meu Deus, eu me arrependo de todo o coração\nde todos os meus pecados e os detesto,\nporque, pecando, não só mereci as penas\njustamente estabelecidas por vós,\nmas principalmente porque vos ofendi,\na vós, sumo bem e digno de ser amado sobre todas as coisas.\nPor isso, proponho firmemente,\ncom a ajuda da vossa graça,\nnão mais pecar\ne fugir das ocasiões próximas de pecado. Amém.",
+    "la": "Deus meus, ex toto corde paenitet me\nomnium meorum peccatorum, eaque detestor,\nquia peccando, non solum poenas a te iuste statutas promeritus sum,\nsed praesertim quia offendi te,\nsummum bonum, ac dignum qui super omnia diligaris.\nIdeo firmiter propono,\nadiuvante gratia tua,\nde cetero me non peccaturum\npeccandique occasiones proximas fugiturum. Amen."
+   },
+   "categorias": [
+    "confissao",
+    "antes-dormir",
+    "essenciais"
+   ],
+   "tempos": [],
+   "nota": "Rezado na Confissão, depois de dizer os pecados, e todas as noites no exame de consciência.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "ato-contricao-tradicional",
+   "titulo": {
+    "pt": "Ato de Contrição (fórmula tradicional brasileira)",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Senhor meu, Jesus Cristo, Deus e Homem verdadeiro,\nCriador e Redentor meu,\npor serdes vós quem sois, sumamente bom\ne digno de ser amado sobre todas as coisas,\ne porque vos amo e estimo,\npesa-me, Senhor, de todo o meu coração, de vos ter ofendido;\npesa-me também por ter perdido o céu e merecido o inferno.\nE proponho firmemente, ajudado com o auxílio da vossa divina graça,\nemendar-me e nunca mais vos tornar a ofender,\ne espero alcançar o perdão das minhas culpas\npela vossa infinita misericórdia. Amém.",
+    "la": ""
+   },
+   "categorias": [
+    "confissao",
+    "antes-dormir"
+   ],
+   "tempos": [],
+   "nota": "Fórmula transmitida pelos antigos catecismos e muito rezada no Brasil.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "confiteor",
+   "titulo": {
+    "pt": "Confesso a Deus (Confiteor)",
+    "la": "Confiteor"
+   },
+   "texto": {
+    "pt": "Confesso a Deus todo-poderoso\ne a vós, irmãos e irmãs,\nque pequei muitas vezes\npor pensamentos, palavras, atos e omissões:\npor minha culpa, minha culpa, minha tão grande culpa.\nPor isso, peço à Virgem Maria, sempre Virgem,\naos Anjos e Santos\ne a vós, irmãos e irmãs,\nque rogueis por mim a Deus, Nosso Senhor. Amém.",
+    "la": "Confiteor Deo omnipotenti\net vobis, fratres,\nquia peccavi nimis\ncogitatione, verbo, opere et omissione:\nmea culpa, mea culpa, mea maxima culpa.\nIdeo precor beatam Mariam semper Virginem,\nomnes Angelos et Sanctos,\net vos, fratres,\norare pro me ad Dominum Deum nostrum. Amen."
+   },
+   "categorias": [
+    "confissao",
+    "missa-comunhao",
+    "antes-dormir"
+   ],
+   "tempos": [],
+   "nota": "Reconhecimento dos pecados, rezado no início da Missa e no exame de consciência.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "oferecimento-do-dia",
+   "titulo": {
+    "pt": "Oferecimento do dia",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Divino Coração de Jesus,\neu vos ofereço, pelo Coração Imaculado de Maria,\nas orações, obras, alegrias e sofrimentos deste dia,\nem reparação das ofensas que vos são feitas\ne por todas as intenções pelas quais\ncontinuamente vos ofereceis sobre os altares.\nEu vo-los ofereço, de modo especial,\npelas intenções do Santo Padre, o Papa. Amém.",
+    "la": ""
+   },
+   "categorias": [
+    "ao-acordar",
+    "igreja-mundo"
+   ],
+   "tempos": [],
+   "nota": "Oferecimento tradicional do Apostolado da Oração, para rezar logo ao levantar.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "oracao-da-manha",
+   "titulo": {
+    "pt": "Oração da manhã",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Eu vos adoro, meu Deus,\ne vos amo de todo o coração.\nAgradeço-vos por me terdes criado, feito cristão\ne conservado nesta noite.\nOfereço-vos as ações deste dia:\nfazei que sejam todas segundo a vossa santa vontade\ne para a vossa maior glória.\nPreservai-me do pecado e de todo mal.\nQue a vossa graça esteja sempre comigo\ne com todos os meus queridos. Amém.",
+    "la": ""
+   },
+   "categorias": [
+    "ao-acordar"
+   ],
+   "tempos": [],
+   "nota": "Oração tradicional dos antigos catecismos (Catecismo de São Pio X).",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "oracao-da-noite",
+   "titulo": {
+    "pt": "Oração da noite",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Eu vos adoro, meu Deus,\ne vos amo de todo o coração.\nAgradeço-vos por me terdes criado, feito cristão\ne conservado neste dia.\nPerdoai-me o mal que hoje pratiquei\ne, se algum bem fiz, aceitai-o.\nGuardai-me durante o descanso\ne livrai-me de todos os perigos.\nQue a vossa graça esteja sempre comigo\ne com todos os meus queridos. Amém.",
+    "la": ""
+   },
+   "categorias": [
+    "antes-dormir"
+   ],
+   "tempos": [],
+   "nota": "Oração tradicional dos antigos catecismos (Catecismo de São Pio X).",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "exame-consciencia-noite",
+   "titulo": {
+    "pt": "Exame de consciência da noite",
+    "la": ""
+   },
+   "texto": {
+    "pt": "1. Coloque-se na presença de Deus: faça o Sinal da Cruz e peça a luz do Espírito Santo.\n\n2. Agradeça: lembre-se das coisas boas do dia e dê graças a Deus por elas.\n\n3. Reveja o dia: pense nos seus pensamentos, palavras, atos e omissões. Como tratei Deus, as pessoas ao meu redor e a mim mesmo?\n\n4. Peça perdão: reze o Ato de Contrição.\n\n5. Proponha: escolha uma coisa concreta para melhorar amanhã e entregue a noite nas mãos de Deus.",
+    "la": ""
+   },
+   "categorias": [
+    "antes-dormir",
+    "confissao"
+   ],
+   "tempos": [],
+   "nota": "Roteiro breve para rezar todas as noites, de dois a cinco minutos.",
+   "fonte": "Roteiro escrito para o app",
+   "tipo": "guia"
+  },
+  {
+   "id": "anjo-da-guarda",
+   "titulo": {
+    "pt": "Santo Anjo do Senhor",
+    "la": "Angele Dei"
+   },
+   "texto": {
+    "pt": "Santo Anjo do Senhor,\nmeu zeloso guardador,\nse a ti me confiou a piedade divina,\nsempre me rege, me guarda,\nme governa e me ilumina. Amém.",
+    "la": "Angele Dei,\nqui custos es mei,\nme, tibi commissum pietate superna,\nillumina, custodi,\nrege et guberna. Amen."
+   },
+   "categorias": [
+    "ao-acordar",
+    "antes-dormir",
+    "santos-anjos",
+    "familia"
+   ],
+   "tempos": [],
+   "nota": "A Igreja ensina que cada pessoa tem um Anjo da Guarda que a protege e acompanha.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "angelus",
+   "titulo": {
+    "pt": "Angelus (O Anjo do Senhor)",
+    "la": "Angelus"
+   },
+   "texto": {
+    "pt": "V. O Anjo do Senhor anunciou a Maria.\nR. E ela concebeu do Espírito Santo.\nAve Maria...\n\nV. Eis aqui a serva do Senhor.\nR. Faça-se em mim segundo a vossa palavra.\nAve Maria...\n\nV. E o Verbo se fez carne.\nR. E habitou entre nós.\nAve Maria...\n\nV. Rogai por nós, santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo.\n\nOremos: Infundi, Senhor, a vossa graça em nossas almas,\npara que nós, que pela anunciação do Anjo\nconhecemos a encarnação de Cristo, vosso Filho,\ncheguemos, por sua paixão e cruz,\nà glória da ressurreição.\nPelo mesmo Cristo, Nosso Senhor. Amém.",
+    "la": "V. Angelus Domini nuntiavit Mariae.\nR. Et concepit de Spiritu Sancto.\nAve Maria...\n\nV. Ecce ancilla Domini.\nR. Fiat mihi secundum verbum tuum.\nAve Maria...\n\nV. Et Verbum caro factum est.\nR. Et habitavit in nobis.\nAve Maria...\n\nV. Ora pro nobis, sancta Dei Genetrix.\nR. Ut digni efficiamur promissionibus Christi.\n\nOremus. Gratiam tuam, quaesumus, Domine,\nmentibus nostris infunde;\nut qui, Angelo nuntiante,\nChristi Filii tui incarnationem cognovimus,\nper passionem eius et crucem\nad resurrectionis gloriam perducamur.\nPer eundem Christum Dominum nostrum. Amen."
+   },
+   "categorias": [
+    "durante-dia",
+    "nossa-senhora"
+   ],
+   "tempos": [],
+   "nota": "Tradicionalmente rezado às 6h, ao meio-dia e às 18h. No Tempo Pascal é substituído pelo Regina Caeli.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "regina-caeli",
+   "titulo": {
+    "pt": "Rainha do Céu (Regina Caeli)",
+    "la": "Regina Caeli"
+   },
+   "texto": {
+    "pt": "Rainha do céu, alegrai-vos, aleluia!\nPorque aquele que merecestes trazer em vosso seio, aleluia,\nressuscitou como disse, aleluia!\nRogai a Deus por nós, aleluia!\nV. Exultai e alegrai-vos, ó Virgem Maria, aleluia!\nR. Porque o Senhor ressuscitou verdadeiramente, aleluia!\n\nOremos: Ó Deus, que vos dignastes alegrar o mundo\ncom a ressurreição do vosso Filho, Nosso Senhor Jesus Cristo,\nconcedei-nos, por intercessão da Virgem Maria, sua Mãe,\nalcançar as alegrias da vida eterna.\nPelo mesmo Cristo, Nosso Senhor. Amém.",
+    "la": "Regina caeli, laetare, alleluia.\nQuia quem meruisti portare, alleluia,\nresurrexit, sicut dixit, alleluia.\nOra pro nobis Deum, alleluia.\nV. Gaude et laetare, Virgo Maria, alleluia.\nR. Quia surrexit Dominus vere, alleluia.\n\nOremus. Deus, qui per resurrectionem Filii tui,\nDomini nostri Iesu Christi,\nmundum laetificare dignatus es,\npraesta, quaesumus, ut per eius Genetricem Virginem Mariam\nperpetuae capiamus gaudia vitae.\nPer eundem Christum Dominum nostrum. Amen."
+   },
+   "categorias": [
+    "durante-dia",
+    "nossa-senhora",
+    "tempos-liturgicos"
+   ],
+   "tempos": [
+    "pascoa"
+   ],
+   "nota": "Substitui o Angelus do Domingo de Páscoa até Pentecostes.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "salve-rainha",
+   "titulo": {
+    "pt": "Salve Rainha",
+    "la": "Salve Regina"
+   },
+   "texto": {
+    "pt": "Salve, Rainha, Mãe de misericórdia,\nvida, doçura e esperança nossa, salve!\nA vós bradamos, os degredados filhos de Eva.\nA vós suspiramos, gemendo e chorando\nneste vale de lágrimas.\nEia, pois, advogada nossa,\nesses vossos olhos misericordiosos a nós volvei.\nE depois deste desterro, mostrai-nos Jesus,\nbendito fruto do vosso ventre.\nÓ clemente, ó piedosa, ó doce sempre Virgem Maria.\nV. Rogai por nós, santa Mãe de Deus.\nR. Para que sejamos dignos das promessas de Cristo. Amém.",
+    "la": "Salve, Regina, Mater misericordiae,\nvita, dulcedo, et spes nostra, salve.\nAd te clamamus, exsules filii Hevae.\nAd te suspiramus, gementes et flentes\nin hac lacrimarum valle.\nEia, ergo, advocata nostra,\nillos tuos misericordes oculos ad nos converte.\nEt Iesum, benedictum fructum ventris tui,\nnobis post hoc exsilium ostende.\nO clemens, O pia, O dulcis Virgo Maria.\nV. Ora pro nobis, sancta Dei Genetrix.\nR. Ut digni efficiamur promissionibus Christi. Amen."
+   },
+   "categorias": [
+    "nossa-senhora",
+    "antes-dormir",
+    "terco-devocoes",
+    "tempos-liturgicos"
+   ],
+   "tempos": [
+    "comum"
+   ],
+   "nota": "Rezada ao final do Terço e, tradicionalmente, antes de dormir no Tempo Comum.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "alma-redemptoris",
+   "titulo": {
+    "pt": "Ó Santa Mãe do Redentor",
+    "la": "Alma Redemptoris Mater"
+   },
+   "texto": {
+    "pt": "Ó Santa Mãe do Redentor,\nporta do céu sempre aberta e estrela do mar,\nsocorrei o povo que cai e procura levantar-se.\nVós que, para espanto da natureza,\ngerastes o vosso santo Criador,\nVirgem antes e depois,\nque recebestes da boca de Gabriel aquela saudação,\ntende piedade de nós, pecadores.",
+    "la": "Alma Redemptoris Mater,\nquae pervia caeli porta manes,\net stella maris, succurre cadenti,\nsurgere qui curat, populo:\ntu quae genuisti, natura mirante,\ntuum sanctum Genitorem,\nVirgo prius ac posterius,\nGabrielis ab ore sumens illud Ave,\npeccatorum miserere."
+   },
+   "categorias": [
+    "nossa-senhora",
+    "tempos-liturgicos"
+   ],
+   "tempos": [
+    "advento",
+    "natal"
+   ],
+   "nota": "Antífona mariana do Advento e do Natal.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "ave-regina-caelorum",
+   "titulo": {
+    "pt": "Ave, Rainha do Céu",
+    "la": "Ave Regina Caelorum"
+   },
+   "texto": {
+    "pt": "Ave, Rainha do céu;\nave, Senhora dos Anjos;\nsalve, raiz; salve, porta,\nda qual nasceu a luz do mundo.\nAlegrai-vos, Virgem gloriosa,\nbela entre todas;\nsalve, ó toda formosa,\ne rogai a Cristo por nós.",
+    "la": "Ave, Regina caelorum,\nave, Domina Angelorum:\nsalve, radix, salve, porta,\nex qua mundo lux est orta:\ngaude, Virgo gloriosa,\nsuper omnes speciosa,\nvale, o valde decora,\net pro nobis Christum exora."
+   },
+   "categorias": [
+    "nossa-senhora",
+    "tempos-liturgicos"
+   ],
+   "tempos": [
+    "quaresma"
+   ],
+   "nota": "Antífona mariana da Quaresma.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "sub-tuum",
+   "titulo": {
+    "pt": "À vossa proteção",
+    "la": "Sub tuum praesidium"
+   },
+   "texto": {
+    "pt": "À vossa proteção recorremos,\nSanta Mãe de Deus;\nnão desprezeis as nossas súplicas\nem nossas necessidades,\nmas livrai-nos sempre de todos os perigos,\nó Virgem gloriosa e bendita. Amém.",
+    "la": "Sub tuum praesidium confugimus,\nSancta Dei Genetrix;\nnostras deprecationes ne despicias\nin necessitatibus,\nsed a periculis cunctis libera nos semper,\nVirgo gloriosa et benedicta. Amen."
+   },
+   "categorias": [
+    "nossa-senhora",
+    "pedidos-aflicoes"
+   ],
+   "tempos": [],
+   "nota": "A mais antiga oração mariana conhecida, do século III.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "lembrai-vos",
+   "titulo": {
+    "pt": "Lembrai-vos",
+    "la": "Memorare"
+   },
+   "texto": {
+    "pt": "Lembrai-vos, ó piíssima Virgem Maria,\nque nunca se ouviu dizer\nque algum daqueles que têm recorrido à vossa proteção,\nimplorado a vossa assistência\ne reclamado o vosso socorro,\nfosse por vós desamparado.\nAnimado eu, pois, com igual confiança,\na vós, ó Virgem entre todas singular,\ncomo a Mãe recorro, de vós me valho\ne, gemendo sob o peso dos meus pecados,\nme prostro aos vossos pés.\nNão desprezeis as minhas súplicas,\nó Mãe do Verbo de Deus humanado,\nmas dignai-vos de as ouvir propícia\ne de me alcançar o que vos rogo. Amém.",
+    "la": "Memorare, O piissima Virgo Maria,\nnon esse auditum a saeculo,\nquemquam ad tua currentem praesidia,\ntua implorantem auxilia,\ntua petentem suffragia,\nesse derelictum.\nEgo tali animatus confidentia,\nad te, Virgo Virginum, Mater, curro,\nad te venio,\ncoram te gemens peccator assisto.\nNoli, Mater Verbi,\nverba mea despicere;\nsed audi propitia et exaudi. Amen."
+   },
+   "categorias": [
+    "nossa-senhora",
+    "pedidos-aflicoes"
+   ],
+   "tempos": [],
+   "nota": "Oração atribuída a São Bernardo de Claraval.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "magnificat",
+   "titulo": {
+    "pt": "Cântico de Maria (Magnificat)",
+    "la": "Magnificat"
+   },
+   "texto": {
+    "pt": "A minha alma engrandece o Senhor,\ne o meu espírito exulta em Deus, meu Salvador,\nporque olhou para a humildade de sua serva.\nEis que, desde agora, todas as gerações me chamarão bem-aventurada,\nporque o Todo-poderoso fez em mim grandes coisas:\nsanto é o seu nome.\nA sua misericórdia se estende, de geração em geração,\nsobre aqueles que o temem.\nManifestou o poder do seu braço,\ndispersou os soberbos de coração.\nDerrubou do trono os poderosos\ne exaltou os humildes.\nEncheu de bens os famintos\ne despediu os ricos de mãos vazias.\nAcolheu Israel, seu servo,\nlembrado da sua misericórdia,\ncomo havia prometido a nossos pais,\na Abraão e à sua descendência para sempre.\nGlória ao Pai e ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre. Amém.",
+    "la": "Magnificat anima mea Dominum,\net exsultavit spiritus meus in Deo salutari meo,\nquia respexit humilitatem ancillae suae.\nEcce enim ex hoc beatam me dicent omnes generationes,\nquia fecit mihi magna, qui potens est,\net sanctum nomen eius,\net misericordia eius in progenies et progenies\ntimentibus eum.\nFecit potentiam in brachio suo,\ndispersit superbos mente cordis sui;\ndeposuit potentes de sede\net exaltavit humiles.\nEsurientes implevit bonis\net divites dimisit inanes.\nSuscepit Israel puerum suum,\nrecordatus misericordiae suae,\nsicut locutus est ad patres nostros,\nAbraham et semini eius in saecula.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc et semper,\net in saecula saeculorum. Amen."
+   },
+   "categorias": [
+    "nossa-senhora",
+    "agradecimento-louvor"
+   ],
+   "tempos": [],
+   "nota": "O canto de louvor de Maria na visita a Isabel (Lc 1,46-55).",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "te-deum",
+   "titulo": {
+    "pt": "A vós, ó Deus, louvamos (Te Deum)",
+    "la": "Te Deum"
+   },
+   "texto": {
+    "pt": "A vós, ó Deus, louvamos;\na vós, Senhor, reconhecemos.\nA vós, Pai eterno, adora toda a terra.\nA vós, todos os Anjos,\na vós, os Céus e todas as Potestades,\na vós, os Querubins e os Serafins\nproclamam sem cessar:\nSanto, Santo, Santo, Senhor Deus do universo!\nO céu e a terra estão cheios da vossa glória.\nA vós louva o glorioso coro dos Apóstolos,\na vós, a admirável multidão dos Profetas,\na vós, o luminoso exército dos Mártires.\nA vós, por toda a terra, proclama a santa Igreja:\nPai de imensa majestade,\nvosso adorável, verdadeiro e único Filho,\ne também o Espírito Santo Consolador.\nVós sois o Rei da glória, ó Cristo.\nVós sois o Filho eterno do Pai.\nPara salvar o homem,\nnão recusastes o seio da Virgem.\nVencido o aguilhão da morte,\nabristes aos que creem o reino dos céus.\nEstais sentado à direita de Deus, na glória do Pai.\nCremos que havereis de vir como juiz.\nPor isso, vos pedimos: socorrei os vossos servos,\nque remistes com o vosso precioso sangue.\nFazei que sejam contados entre os vossos santos\nna glória eterna.\nSalvai, Senhor, o vosso povo\ne abençoai a vossa herança.\nGovernai-o e exaltai-o para sempre.\nTodos os dias vos bendizemos\ne louvamos o vosso nome para sempre, pelos séculos dos séculos.\nDignai-vos, Senhor, neste dia, guardar-nos sem pecado.\nTende piedade de nós, Senhor, tende piedade de nós.\nDesça sobre nós a vossa misericórdia,\nporque em vós esperamos.\nEm vós, Senhor, esperei:\nnão serei confundido eternamente.",
+    "la": "Te Deum laudamus:\nte Dominum confitemur.\nTe aeternum Patrem omnis terra veneratur.\nTibi omnes Angeli,\ntibi caeli et universae Potestates,\ntibi Cherubim et Seraphim\nincessabili voce proclamant:\nSanctus, Sanctus, Sanctus, Dominus Deus Sabaoth.\nPleni sunt caeli et terra maiestatis gloriae tuae.\nTe gloriosus Apostolorum chorus,\nte Prophetarum laudabilis numerus,\nte Martyrum candidatus laudat exercitus.\nTe per orbem terrarum sancta confitetur Ecclesia,\nPatrem immensae maiestatis;\nvenerandum tuum verum et unicum Filium;\nSanctum quoque Paraclitum Spiritum.\nTu Rex gloriae, Christe.\nTu Patris sempiternus es Filius.\nTu, ad liberandum suscepturus hominem,\nnon horruisti Virginis uterum.\nTu, devicto mortis aculeo,\naperuisti credentibus regna caelorum.\nTu ad dexteram Dei sedes, in gloria Patris.\nIudex crederis esse venturus.\nTe ergo quaesumus, tuis famulis subveni,\nquos pretioso sanguine redemisti.\nAeterna fac cum sanctis tuis\nin gloria numerari.\nSalvum fac populum tuum, Domine,\net benedic hereditati tuae.\nEt rege eos, et extolle illos usque in aeternum.\nPer singulos dies benedicimus te;\net laudamus nomen tuum in saeculum, et in saeculum saeculi.\nDignare, Domine, die isto sine peccato nos custodire.\nMiserere nostri, Domine, miserere nostri.\nFiat misericordia tua, Domine, super nos,\nquemadmodum speravimus in te.\nIn te, Domine, speravi:\nnon confundar in aeternum."
+   },
+   "categorias": [
+    "agradecimento-louvor",
+    "missa-comunhao",
+    "tempos-liturgicos"
+   ],
+   "tempos": [
+    "natal"
+   ],
+   "nota": "Grande hino de ação de graças da Igreja, cantado tradicionalmente no último dia do ano.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "alma-de-cristo",
+   "titulo": {
+    "pt": "Alma de Cristo",
+    "la": "Anima Christi"
+   },
+   "texto": {
+    "pt": "Alma de Cristo, santificai-me.\nCorpo de Cristo, salvai-me.\nSangue de Cristo, inebriai-me.\nÁgua do lado de Cristo, lavai-me.\nPaixão de Cristo, confortai-me.\nÓ bom Jesus, ouvi-me.\nDentro de vossas chagas, escondei-me.\nNão permitais que eu me separe de vós.\nDo inimigo maligno, defendei-me.\nNa hora da minha morte, chamai-me\ne mandai-me ir para vós,\npara que com os vossos santos vos louve\npor todos os séculos dos séculos. Amém.",
+    "la": "Anima Christi, sanctifica me.\nCorpus Christi, salva me.\nSanguis Christi, inebria me.\nAqua lateris Christi, lava me.\nPassio Christi, conforta me.\nO bone Iesu, exaudi me.\nIntra tua vulnera absconde me.\nNe permittas me separari a te.\nAb hoste maligno defende me.\nIn hora mortis meae voca me.\nEt iube me venire ad te,\nut cum Sanctis tuis laudem te\nin saecula saeculorum. Amen."
+   },
+   "categorias": [
+    "missa-comunhao",
+    "pedidos-aflicoes"
+   ],
+   "tempos": [],
+   "nota": "Oração do século XIV, muito querida por Santo Inácio de Loyola. Própria para depois da Comunhão.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "comunhao-espiritual",
+   "titulo": {
+    "pt": "Comunhão espiritual",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Meu Jesus, eu creio que estais presente\nno Santíssimo Sacramento.\nAmo-vos sobre todas as coisas\ne desejo receber-vos em minha alma.\nJá que agora não posso receber-vos sacramentalmente,\nvinde ao menos espiritualmente ao meu coração.\nComo se já vos tivesse recebido,\neu vos abraço e me uno todo a vós.\nNão permitais que eu jamais me separe de vós. Amém.",
+    "la": ""
+   },
+   "categorias": [
+    "missa-comunhao"
+   ],
+   "tempos": [],
+   "nota": "Oração de Santo Afonso Maria de Ligório, para quando não é possível comungar.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "actiones-nostras",
+   "titulo": {
+    "pt": "Antes do trabalho ou do estudo",
+    "la": "Actiones nostras"
+   },
+   "texto": {
+    "pt": "Inspirai, Senhor, as nossas ações\ne ajudai-nos a realizá-las,\npara que em vós comece\ne para vós termine\ntudo aquilo que fizermos.\nPor Cristo, Nosso Senhor. Amém.",
+    "la": "Actiones nostras, quaesumus, Domine,\naspirando praeveni\net adiuvando prosequere:\nut cuncta nostra oratio et operatio\na te semper incipiat,\net per te coepta finiatur.\nPer Christum Dominum nostrum. Amen."
+   },
+   "categorias": [
+    "durante-dia",
+    "ao-acordar"
+   ],
+   "tempos": [],
+   "nota": "Oração tradicional da liturgia, rezada antes de começar o trabalho, o estudo ou uma reunião.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "benedic-domine",
+   "titulo": {
+    "pt": "Bênção da mesa",
+    "la": "Benedic, Domine"
+   },
+   "texto": {
+    "pt": "Abençoai-nos, Senhor,\ne a estes dons que da vossa bondade\nvamos receber.\nPor Cristo, Nosso Senhor. Amém.",
+    "la": "Benedic, Domine, nos et haec tua dona\nquae de tua largitate\nsumus sumpturi.\nPer Christum Dominum nostrum. Amen."
+   },
+   "categorias": [
+    "antes-refeicoes",
+    "familia"
+   ],
+   "tempos": [],
+   "nota": "Reza-se com o Sinal da Cruz antes de comer. Em família, pode-se acrescentar um Pai Nosso.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "agimus-tibi",
+   "titulo": {
+    "pt": "Ação de graças depois da refeição",
+    "la": "Agimus tibi gratias"
+   },
+   "texto": {
+    "pt": "Nós vos damos graças, Deus todo-poderoso,\npor todos os vossos benefícios,\nvós que viveis e reinais\npelos séculos dos séculos. Amém.",
+    "la": "Agimus tibi gratias,\nomnipotens Deus,\npro universis beneficiis tuis,\nqui vivis et regnas\nin saecula saeculorum. Amen."
+   },
+   "categorias": [
+    "depois-refeicoes",
+    "agradecimento-louvor",
+    "familia"
+   ],
+   "tempos": [],
+   "nota": "Pode-se acrescentar: \"Dai, Senhor, o descanso eterno às almas dos fiéis defuntos\".",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "sao-miguel",
+   "titulo": {
+    "pt": "Oração a São Miguel Arcanjo",
+    "la": "Sancte Michael Archangele"
+   },
+   "texto": {
+    "pt": "São Miguel Arcanjo,\ndefendei-nos no combate;\nsede o nosso refúgio\ncontra as maldades e ciladas do demônio.\nOrdene-lhe Deus, instantemente o pedimos;\ne vós, Príncipe da milícia celeste,\npela virtude divina,\nprecipitai no inferno a Satanás\ne aos outros espíritos malignos\nque andam pelo mundo para perder as almas. Amém.",
+    "la": "Sancte Michael Archangele,\ndefende nos in proelio;\ncontra nequitiam et insidias diaboli\nesto praesidium.\nImperet illi Deus, supplices deprecamur:\ntuque, Princeps militiae caelestis,\nSatanam aliosque spiritus malignos,\nqui ad perditionem animarum\npervagantur in mundo,\ndivina virtute in infernum detrude. Amen."
+   },
+   "categorias": [
+    "santos-anjos",
+    "pedidos-aflicoes",
+    "igreja-mundo"
+   ],
+   "tempos": [],
+   "nota": "Oração composta pelo Papa Leão XIII em 1886.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "sao-jose",
+   "titulo": {
+    "pt": "Oração a São José",
+    "la": "Ad te, beate Ioseph"
+   },
+   "texto": {
+    "pt": "A vós, São José, recorremos em nossa tribulação\ne, depois de ter implorado o auxílio de vossa santíssima Esposa,\ncheios de confiança, solicitamos também o vosso patrocínio.\nPor esse laço sagrado de caridade\nque vos uniu à Virgem Imaculada, Mãe de Deus,\ne pelo amor paternal que tivestes ao Menino Jesus,\nhumildemente vos suplicamos que lanceis um olhar benigno\nsobre a herança que Jesus Cristo conquistou com o seu sangue,\ne nos socorrais em nossas necessidades\ncom o vosso auxílio e poder.\nProtegei, ó guarda providente da divina Família,\na raça eleita de Jesus Cristo.\nAfastai para longe de nós, ó pai amantíssimo,\na peste do erro e do vício.\nAssisti-nos do alto do céu, ó nosso fortíssimo sustentáculo,\nna luta contra o poder das trevas;\ne assim como outrora salvastes da morte\na vida ameaçada do Menino Jesus,\nassim também defendei agora a santa Igreja de Deus\ndas ciladas de seus inimigos e de toda adversidade.\nAmparai a cada um de nós com a vossa constante proteção,\na fim de que, a vosso exemplo e sustentados por vosso auxílio,\npossamos viver virtuosamente, morrer piedosamente\ne obter no céu a eterna bem-aventurança. Amém.",
+    "la": "Ad te, beate Ioseph, in tribulatione nostra confugimus,\natque, implorato Sponsae tuae sanctissimae auxilio,\npatrocinium quoque tuum fidenter exposcimus.\nPer eam, quaesumus, quae te\ncum immaculata Virgine Dei Genetrice coniunxit, caritatem,\nperque paternum, quo Puerum Iesum amplexus es, amorem,\nsupplices deprecamur,\nut ad hereditatem, quam Iesus Christus acquisivit Sanguine suo,\nbenignus respicias,\nac necessitatibus nostris tua virtute et ope succurras.\nTuere, o Custos providentissime divinae Familiae,\nIesu Christi subolem electam;\nprohibe a nobis, amantissime Pater,\nomnem errorum ac corruptelarum luem;\npropitius nobis, sospitator noster fortissime,\nin hoc cum potestate tenebrarum certamine e caelo adesto;\net sicut olim Puerum Iesum e summo eripuisti vitae discrimine,\nita nunc Ecclesiam sanctam Dei\nab hostilibus insidiis atque ab omni adversitate defende:\nnosque singulos perpetuo tege patrocinio,\nut ad tui exemplar et ope tua suffulti,\nsancte vivere, pie emori,\nsempiternamque in caelis beatitudinem assequi possimus. Amen."
+   },
+   "categorias": [
+    "santos-anjos",
+    "familia",
+    "pedidos-aflicoes"
+   ],
+   "tempos": [],
+   "nota": "Oração do Papa Leão XIII (1889), tradicionalmente rezada no mês de março, dedicado a São José.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "jesus-maria-jose",
+   "titulo": {
+    "pt": "Jesus, Maria e José",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Jesus, Maria e José,\neu vos dou o meu coração e a minha alma.\nJesus, Maria e José,\nassisti-me na última agonia.\nJesus, Maria e José,\nexpire em paz entre vós a minha alma. Amém.",
+    "la": ""
+   },
+   "categorias": [
+    "familia",
+    "santos-anjos",
+    "antes-dormir"
+   ],
+   "tempos": [],
+   "nota": "Jaculatória tradicional à Sagrada Família.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "oracao-pela-familia",
+   "titulo": {
+    "pt": "Oração pela família",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Senhor Jesus, que vivestes em Nazaré\ncom Maria e José,\nabençoai a nossa família.\nDai-nos paciência para nos compreendermos,\nhumildade para pedir perdão\ne generosidade para perdoar.\nGuardai na vossa paz os que moram nesta casa,\nos que estão longe\ne os que já partiram para junto de vós.\nQue o nosso lar seja sempre um lugar\nde oração, de alegria e de caridade.\nSagrada Família de Nazaré, rogai por nós. Amém.",
+    "la": ""
+   },
+   "categorias": [
+    "familia"
+   ],
+   "tempos": [],
+   "nota": "",
+   "fonte": "Composta para o app (pode ser revisada)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "pelo-papa",
+   "titulo": {
+    "pt": "Oração pelo Papa",
+    "la": "Oratio pro Pontifice"
+   },
+   "texto": {
+    "pt": "V. Oremos pelo nosso Santo Padre, o Papa.\nR. O Senhor o conserve, lhe dê vida\ne o faça feliz na terra,\ne não o entregue à vontade dos seus inimigos.\nPai Nosso... Ave Maria...",
+    "la": "V. Oremus pro Pontifice nostro.\nR. Dominus conservet eum, et vivificet eum,\net beatum faciat eum in terra,\net non tradat eum in animam inimicorum eius.\nPater noster... Ave Maria..."
+   },
+   "categorias": [
+    "igreja-mundo"
+   ],
+   "tempos": [],
+   "nota": "Oração tradicional baseada no Salmo 41(40),3.",
+   "fonte": "Texto latino tradicional; tradução portuguesa feita para o app",
+   "tipo": "oracao"
+  },
+  {
+   "id": "requiem",
+   "titulo": {
+    "pt": "Pelos fiéis defuntos",
+    "la": "Requiem aeternam"
+   },
+   "texto": {
+    "pt": "Dai-lhes, Senhor, o descanso eterno,\ne brilhe para eles a vossa luz perpétua.\nDescansem em paz. Amém.",
+    "la": "Requiem aeternam dona eis, Domine,\net lux perpetua luceat eis.\nRequiescant in pace. Amen."
+   },
+   "categorias": [
+    "falecidos",
+    "depois-refeicoes",
+    "antes-dormir"
+   ],
+   "tempos": [],
+   "nota": "Para rezar por uma pessoa: \"Dai-lhe, Senhor, o descanso eterno... Descanse em paz\".",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "jaculatorias",
+   "titulo": {
+    "pt": "Jaculatórias",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Meu Jesus, misericórdia!\nJesus, eu confio em vós!\nJesus, manso e humilde de coração, fazei o meu coração semelhante ao vosso.\nSagrado Coração de Jesus, eu confio em vós.\nDoce Coração de Maria, sede a minha salvação.\nÓ Maria concebida sem pecado, rogai por nós que recorremos a vós.\nMeu Deus, eu creio, adoro, espero e vos amo.\nGraças e louvores se deem a todo momento\nao Santíssimo e Diviníssimo Sacramento.\nBendito seja Deus!\nSeja feita a vossa vontade.",
+    "la": ""
+   },
+   "categorias": [
+    "durante-dia",
+    "pedidos-aflicoes",
+    "agradecimento-louvor"
+   ],
+   "tempos": [],
+   "nota": "Orações curtíssimas que se rezam ao longo do dia, como \"flechas\" lançadas ao coração de Deus.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "oracao-fatima",
+   "titulo": {
+    "pt": "Ó meu Jesus (oração de Fátima)",
+    "la": "Domine Iesu"
+   },
+   "texto": {
+    "pt": "Ó meu Jesus, perdoai-nos,\nlivrai-nos do fogo do inferno,\nlevai as almas todas para o céu\ne socorrei principalmente as que mais precisarem.",
+    "la": "Domine Iesu, dimitte nobis debita nostra,\nsalva nos ab igne inferiori,\nperduc in caelum omnes animas,\npraesertim eas, quae misericordiae tuae maxime indigent."
+   },
+   "categorias": [
+    "terco-devocoes"
+   ],
+   "tempos": [],
+   "nota": "Ensinada por Nossa Senhora em Fátima (1917). Rezada depois do Glória, em cada mistério do Terço.",
+   "fonte": "Texto tradicional (domínio público)",
+   "tipo": "oracao"
+  },
+  {
+   "id": "como-rezar-terco",
+   "titulo": {
+    "pt": "Como rezar o Terço",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Início\nSinal da Cruz. Creio. Um Pai Nosso, três Ave-Marias (pedindo fé, esperança e caridade) e um Glória.\n\nEm cada um dos cinco mistérios\nAnuncia-se o mistério e medita-se um instante.\nUm Pai Nosso, dez Ave-Marias, um Glória e a oração de Fátima (Ó meu Jesus).\n\nFinal\nSalve Rainha e Sinal da Cruz.\n\nMistérios Gozosos (segunda-feira e sábado)\n1. A Anunciação do Anjo a Maria\n2. A visita de Maria a Isabel\n3. O nascimento de Jesus em Belém\n4. A apresentação de Jesus no Templo\n5. Jesus perdido e encontrado no Templo\n\nMistérios Luminosos (quinta-feira)\n1. O Batismo de Jesus no Jordão\n2. As bodas de Caná\n3. O anúncio do Reino de Deus e o convite à conversão\n4. A Transfiguração\n5. A instituição da Eucaristia\n\nMistérios Dolorosos (terça-feira e sexta-feira)\n1. A agonia de Jesus no Horto\n2. A flagelação\n3. A coroação de espinhos\n4. Jesus carrega a cruz\n5. A crucificação e morte de Jesus\n\nMistérios Gloriosos (quarta-feira e domingo)\n1. A Ressurreição\n2. A Ascensão\n3. A vinda do Espírito Santo\n4. A Assunção de Maria\n5. A coroação de Maria, Rainha do céu e da terra",
+    "la": ""
+   },
+   "categorias": [
+    "terco-devocoes",
+    "nossa-senhora"
+   ],
+   "tempos": [],
+   "nota": "O Rosário completo são os quatro conjuntos de mistérios; o Terço é um deles.",
+   "fonte": "Roteiro escrito para o app",
+   "tipo": "guia"
+  },
+  {
+   "id": "como-se-confessar",
+   "titulo": {
+    "pt": "Como se confessar",
+    "la": ""
+   },
+   "texto": {
+    "pt": "1. Exame de consciência\nAntes de ir, peça a luz do Espírito Santo e reveja sua vida desde a última confissão, à luz dos Mandamentos.\n\n2. Arrependimento e propósito\nArrependa-se sinceramente por ter ofendido a Deus e decida não voltar a pecar.\n\n3. Diante do sacerdote\nFaça o Sinal da Cruz e diga há quanto tempo foi a última confissão.\n\n4. Diga os pecados\nCom simplicidade e sinceridade, todos os pecados graves, dizendo quantas vezes, se possível. Pode dizer também os leves.\n\n5. Ouça o conselho e a penitência\nO sacerdote indicará uma penitência.\n\n6. Ato de Contrição\nReze o Ato de Contrição quando o sacerdote pedir.\n\n7. Absolvição\nReceba a absolvição e responda \"Amém\".\n\n8. Cumpra a penitência\nDepois, agradeça a Deus pelo perdão recebido.",
+    "la": ""
+   },
+   "categorias": [
+    "confissao"
+   ],
+   "tempos": [],
+   "nota": "Requisitos para uma boa confissão: exame de consciência, arrependimento, propósito de emenda, dizer os pecados e cumprir a penitência.",
+   "fonte": "Roteiro escrito para o app",
+   "tipo": "guia"
+  },
+  {
+   "id": "exame-consciencia-confissao",
+   "titulo": {
+    "pt": "Exame de consciência para a Confissão",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Para com Deus\nRezei todos os dias? Faltei à Missa aos domingos ou dias santos sem motivo grave?\nUsei o nome de Deus em vão? Duvidei da fé ou me envergonhei dela?\nRecorri a superstições, horóscopo ou práticas contrárias à fé?\n\nPara com o próximo\nDesobedeci ou desrespeitei meus pais ou superiores? Descuidei da minha família?\nGuardei ódio, rancor ou desejo de vingança? Briguei, ofendi, agredi?\nMenti, caluniei ou falei mal dos outros? Revelei segredos?\nRoubei, enganei ou deixei de pagar o que devia? Fui injusto no trabalho?\nDeixei de ajudar quem precisava, podendo fazê-lo?\n\nPara comigo mesmo\nFui orgulhoso, vaidoso ou invejoso?\nCometi excessos na comida, na bebida ou no uso de drogas?\nPequei contra a castidade em pensamentos, olhares, palavras ou atos?\nFui preguiçoso no cumprimento dos meus deveres?",
+    "la": ""
+   },
+   "categorias": [
+    "confissao"
+   ],
+   "tempos": [],
+   "nota": "Roteiro simples baseado nos Mandamentos. Não precisa responder a tudo: é uma ajuda para lembrar.",
+   "fonte": "Roteiro escrito para o app",
+   "tipo": "guia"
+  },
+  {
+   "id": "mandamentos",
+   "titulo": {
+    "pt": "Os Dez Mandamentos",
+    "la": "Decalogus"
+   },
+   "texto": {
+    "pt": "1. Amar a Deus sobre todas as coisas.\n2. Não tomar seu santo nome em vão.\n3. Guardar domingos e festas de guarda.\n4. Honrar pai e mãe.\n5. Não matar.\n6. Não pecar contra a castidade.\n7. Não furtar.\n8. Não levantar falso testemunho.\n9. Não desejar a mulher do próximo.\n10. Não cobiçar as coisas alheias.",
+    "la": ""
+   },
+   "categorias": [
+    "fe-vida-crista",
+    "confissao"
+   ],
+   "tempos": [],
+   "nota": "Fórmula catequética dos Mandamentos da Lei de Deus (Ex 20,2-17; Dt 5,6-21).",
+   "fonte": "Catecismo da Igreja Católica (resumo)",
+   "tipo": "guia"
+  },
+  {
+   "id": "preceitos-igreja",
+   "titulo": {
+    "pt": "Mandamentos da Igreja",
+    "la": ""
+   },
+   "texto": {
+    "pt": "1. Participar da Missa nos domingos e festas de guarda e abster-se de trabalhos que impeçam a santificação desses dias.\n2. Confessar-se ao menos uma vez por ano.\n3. Receber a Eucaristia ao menos pela Páscoa.\n4. Guardar jejum e abstinência nos dias estabelecidos pela Igreja.\n5. Ajudar a Igreja em suas necessidades.",
+    "la": ""
+   },
+   "categorias": [
+    "fe-vida-crista"
+   ],
+   "tempos": [],
+   "nota": "Catecismo da Igreja Católica, n. 2042-2043.",
+   "fonte": "Catecismo da Igreja Católica (resumo)",
+   "tipo": "guia"
+  },
+  {
+   "id": "sacramentos",
+   "titulo": {
+    "pt": "Os Sete Sacramentos",
+    "la": ""
+   },
+   "texto": {
+    "pt": "1. Batismo\n2. Confirmação (Crisma)\n3. Eucaristia\n4. Penitência (Confissão)\n5. Unção dos Enfermos\n6. Ordem\n7. Matrimônio",
+    "la": ""
+   },
+   "categorias": [
+    "fe-vida-crista"
+   ],
+   "tempos": [],
+   "nota": "Sinais eficazes da graça, instituídos por Cristo e confiados à Igreja.",
+   "fonte": "Catecismo da Igreja Católica (resumo)",
+   "tipo": "guia"
+  },
+  {
+   "id": "obras-misericordia",
+   "titulo": {
+    "pt": "Obras de misericórdia",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Corporais\n1. Dar de comer a quem tem fome.\n2. Dar de beber a quem tem sede.\n3. Vestir os nus.\n4. Dar pousada aos peregrinos.\n5. Visitar os enfermos.\n6. Visitar os presos.\n7. Enterrar os mortos.\n\nEspirituais\n1. Dar bom conselho.\n2. Ensinar os ignorantes.\n3. Corrigir os que erram.\n4. Consolar os tristes.\n5. Perdoar as injúrias.\n6. Suportar com paciência as fraquezas do próximo.\n7. Rezar a Deus pelos vivos e pelos mortos.",
+    "la": ""
+   },
+   "categorias": [
+    "fe-vida-crista"
+   ],
+   "tempos": [],
+   "nota": "Catecismo da Igreja Católica, n. 2447.",
+   "fonte": "Catecismo da Igreja Católica (resumo)",
+   "tipo": "guia"
+  },
+  {
+   "id": "virtudes",
+   "titulo": {
+    "pt": "Virtudes e dons",
+    "la": ""
+   },
+   "texto": {
+    "pt": "Virtudes teologais\nFé, Esperança e Caridade.\n\nVirtudes cardeais\nPrudência, Justiça, Fortaleza e Temperança.\n\nDons do Espírito Santo\nSabedoria, Entendimento, Conselho, Fortaleza, Ciência, Piedade e Temor de Deus.\n\nPecados capitais e virtudes opostas\nSoberba e humildade; avareza e generosidade; luxúria e castidade; ira e paciência; gula e temperança; inveja e caridade; preguiça e diligência.",
+    "la": ""
+   },
+   "categorias": [
+    "fe-vida-crista"
+   ],
+   "tempos": [],
+   "nota": "",
+   "fonte": "Catecismo da Igreja Católica (resumo)",
+   "tipo": "guia"
+  }
+ ]
+}

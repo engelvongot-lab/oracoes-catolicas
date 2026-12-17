@@ -1,0 +1,74 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:oracoes_catolicas/estado.dart';
+import 'package:oracoes_catolicas/leitor.dart';
+import 'package:oracoes_catolicas/liturgia.dart';
+import 'package:oracoes_catolicas/main.dart';
+import 'package:oracoes_catolicas/modelos.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  group('conteúdo', () {
+    late Conteudo c;
+    setUpAll(() async => c = await Conteudo.carregar());
+
+    test('carrega orações e categorias', () {
+      expect(c.oracoes.length, greaterThan(40));
+      expect(c.categorias.length, 18);
+      for (final cat in c.categorias) {
+        expect(c.daCategoria(cat.id), isNotEmpty, reason: cat.id);
+      }
+    });
+
+    test('busca ignora acentos e acha Latim', () {
+      expect(c.buscar('oracao da manha').first.id, 'oracao-da-manha');
+      expect(c.buscar('Pater noster').first.id, 'pai-nosso');
+      expect(c.buscar('perdao'), isNotEmpty);
+    });
+  });
+
+  test('Latim adaptado para a voz italiana', () {
+    expect(latimParaItaliano('gratia plena'), 'grazia plena');
+    expect(latimParaItaliano('in caelis'), 'in celis');
+    expect(latimParaItaliano('ostium'), 'ostium');
+    expect(latimParaItaliano('mihi'), 'michi');
+    expect(limparParaFala('V. Ecce ancilla Domini.\nAve Maria...'), 'Ecce ancilla Domini.\nAve Maria.');
+  });
+
+  test('tempo litúrgico', () {
+    expect(domingoDePascoa(2026), DateTime(2026, 4, 5));
+    expect(domingoDePascoa(2027), DateTime(2027, 3, 28));
+    expect(inicioDoAdvento(2026), DateTime(2026, 11, 29));
+    expect(tempoLiturgico(DateTime(2026, 12, 17)), TempoLiturgico.advento);
+    expect(tempoLiturgico(DateTime(2026, 12, 31)), TempoLiturgico.natal);
+    expect(tempoLiturgico(DateTime(2027, 3, 1)), TempoLiturgico.quaresma);
+    expect(tempoLiturgico(DateTime(2027, 4, 10)), TempoLiturgico.pascoa);
+    expect(tempoLiturgico(DateTime(2027, 5, 16)), TempoLiturgico.pentecostes);
+    expect(tempoLiturgico(DateTime(2027, 7, 1)), TempoLiturgico.comum);
+  });
+
+  testWidgets('abre categoria e oração', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final estado = await tester.runAsync(EstadoApp.iniciar);
+    await tester.pumpWidget(AppOracoes(estado: estado!));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Orações Católicas'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Antes das refeições'), 200, scrollable: find.byType(Scrollable).first);
+    await tester.tap(find.text('Antes das refeições'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Bênção da mesa'));
+    await tester.pumpAndSettle();
+
+    expect(find.textContaining('Abençoai-nos, Senhor'), findsOneWidget);
+    await tester.tap(find.text('Latim'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Benedic, Domine, nos'), findsOneWidget);
+
+    await tester.tap(find.byIcon(Icons.star_outline));
+    await tester.pumpAndSettle();
+    expect(estado.ehFavorita('benedic-domine'), isTrue);
+  });
+}

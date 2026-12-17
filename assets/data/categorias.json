@@ -1,0 +1,140 @@
+{
+ "versao": 1,
+ "categorias": [
+  {
+   "id": "ao-acordar",
+   "nome": "Ao acordar",
+   "descricao": "Para começar o dia com Deus",
+   "icone": "wb_sunny",
+   "horario": [
+    4,
+    10
+   ]
+  },
+  {
+   "id": "antes-refeicoes",
+   "nome": "Antes das refeições",
+   "descricao": "Para abençoar o alimento e a família reunida",
+   "icone": "restaurant",
+   "horario": null
+  },
+  {
+   "id": "depois-refeicoes",
+   "nome": "Depois das refeições",
+   "descricao": "Ação de graças pelo alimento",
+   "icone": "emoji_food_beverage",
+   "horario": null
+  },
+  {
+   "id": "durante-dia",
+   "nome": "Durante o dia",
+   "descricao": "Angelus, trabalho, estudo e jaculatórias",
+   "icone": "schedule",
+   "horario": [
+    10,
+    18
+   ]
+  },
+  {
+   "id": "antes-dormir",
+   "nome": "Antes de dormir",
+   "descricao": "Exame de consciência e entrega da noite",
+   "icone": "bedtime",
+   "horario": [
+    18,
+    4
+   ]
+  },
+  {
+   "id": "confissao",
+   "nome": "Confissão",
+   "descricao": "Preparação, exame de consciência e contrição",
+   "icone": "healing",
+   "horario": null
+  },
+  {
+   "id": "missa-comunhao",
+   "nome": "Missa e Comunhão",
+   "descricao": "Antes e depois da Santa Missa",
+   "icone": "church",
+   "horario": null
+  },
+  {
+   "id": "agradecimento-louvor",
+   "nome": "Agradecimento e louvor",
+   "descricao": "Para dar graças a Deus",
+   "icone": "celebration",
+   "horario": null
+  },
+  {
+   "id": "pedidos-aflicoes",
+   "nome": "Pedidos e aflições",
+   "descricao": "Para os momentos difíceis",
+   "icone": "volunteer_activism",
+   "horario": null
+  },
+  {
+   "id": "nossa-senhora",
+   "nome": "Nossa Senhora",
+   "descricao": "Orações marianas",
+   "icone": "local_florist",
+   "horario": null
+  },
+  {
+   "id": "terco-devocoes",
+   "nome": "Terço e devoções",
+   "descricao": "Santo Rosário e outras devoções",
+   "icone": "radio_button_checked",
+   "horario": null
+  },
+  {
+   "id": "familia",
+   "nome": "Família",
+   "descricao": "Pela família e pelo lar",
+   "icone": "family_restroom",
+   "horario": null
+  },
+  {
+   "id": "santos-anjos",
+   "nome": "Santos e anjos",
+   "descricao": "São José, São Miguel e o Anjo da Guarda",
+   "icone": "shield",
+   "horario": null
+  },
+  {
+   "id": "igreja-mundo",
+   "nome": "Pela Igreja e pelo mundo",
+   "descricao": "Pelo Papa e pelas intenções da Igreja",
+   "icone": "public",
+   "horario": null
+  },
+  {
+   "id": "falecidos",
+   "nome": "Pelos falecidos",
+   "descricao": "Pelas almas dos fiéis defuntos",
+   "icone": "local_fire_department",
+   "horario": null
+  },
+  {
+   "id": "tempos-liturgicos",
+   "nome": "Tempos litúrgicos",
+   "descricao": "Advento, Natal, Quaresma, Páscoa e Pentecostes",
+   "icone": "event",
+   "horario": null
+  },
+  {
+   "id": "essenciais",
+   "nome": "Orações essenciais",
+   "descricao": "As orações que todo católico sabe de cor",
+   "icone": "star",
+   "horario": null
+  },
+  {
+   "id": "fe-vida-crista",
+   "nome": "Fé e vida cristã",
+   "descricao": "Mandamentos, sacramentos e obras de misericórdia",
+   "icone": "menu_book",
+   "horario": null
+  }
+ ]
+}
