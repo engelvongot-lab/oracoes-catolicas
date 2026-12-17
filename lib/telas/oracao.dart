@@ -168,8 +168,6 @@ class _BotaoOuvir extends StatelessWidget {
             };
             if (idioma == null) return;
             final texto = idioma == IdiomaFala.latim ? oracao.textoLa : oracao.textoPt;
-            await leitor.ler(oracao.id, texto, idioma);
-            if (!context.mounted) return;
             final tem = await leitor.temVoz(idioma);
             if (tem == false && context.mounted) {
               ScaffoldMessenger.of(context).showSnackBar(SnackBar(
@@ -178,13 +176,17 @@ class _BotaoOuvir extends StatelessWidget {
                     : 'Não encontrei a voz em português. Veja em Ajustes como instalá-la.'),
               ));
             }
+            await leitor.ler(oracao.id, texto, idioma);
           },
         );
       },
     );
   }
 
-  Future<IdiomaFala?> _escolherIdioma(BuildContext context) => showModalBottomSheet<IdiomaFala>(
+  Future<IdiomaFala?> _escolherIdioma(BuildContext context) => escolherIdiomaFala(context);
+}
+
+Future<IdiomaFala?> escolherIdiomaFala(BuildContext context) => showModalBottomSheet<IdiomaFala>(
         context: context,
         builder: (context) => SafeArea(
           child: Column(
@@ -205,7 +207,6 @@ class _BotaoOuvir extends StatelessWidget {
           ),
         ),
       );
-}
 
 /// Mostra o texto destacando "V." e "R." e os títulos de seção dos guias.
 class TextoOracao extends StatelessWidget {

@@ -7,6 +7,8 @@ import 'ajustes.dart';
 import 'busca.dart';
 import 'categoria.dart';
 import 'lista.dart';
+import 'terco_guiado.dart';
+import '../terco.dart';
 
 /// Tela principal com a barra de navegação inferior (ou lateral, em telas largas).
 class TelaPrincipal extends StatefulWidget {
@@ -111,6 +113,15 @@ class _Inicio extends StatelessWidget {
               onTap: () => abrirCategoria(context, c),
             ),
           ),
+        Card(
+          child: ListTile(
+            leading: const Icon(Icons.radio_button_checked),
+            title: const Text('Rezar o Terço'),
+            subtitle: Text('Hoje: ${misteriosDoDia(agora).nome}'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => abrirTercoGuiado(context),
+          ),
+        ),
         if (doTempo.isNotEmpty)
           Card(
             child: ListTile(

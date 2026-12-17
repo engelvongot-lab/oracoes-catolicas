@@ -5,6 +5,7 @@ import 'package:oracoes_catolicas/leitor.dart';
 import 'package:oracoes_catolicas/liturgia.dart';
 import 'package:oracoes_catolicas/main.dart';
 import 'package:oracoes_catolicas/modelos.dart';
+import 'package:oracoes_catolicas/terco.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -47,6 +48,35 @@ void main() {
     expect(tempoLiturgico(DateTime(2027, 4, 10)), TempoLiturgico.pascoa);
     expect(tempoLiturgico(DateTime(2027, 5, 16)), TempoLiturgico.pentecostes);
     expect(tempoLiturgico(DateTime(2027, 7, 1)), TempoLiturgico.comum);
+  });
+
+  test('passos do Terço', () {
+    final p = passosDoTerco(misteriosGozosos);
+    expect(p.length, 7 + 5 * 14 + 2);
+    expect(p.where((x) => x.oracaoId == 'ave-maria').length, 53);
+    expect(passosDoTerco(misteriosGozosos, comLadainha: true).length, p.length + 1);
+    expect(misteriosDoDia(DateTime(2026, 12, 17)), misteriosLuminosos); // quinta-feira
+  });
+
+  test('todas as orações do Terço existem no conteúdo', () async {
+    final c = await Conteudo.carregar();
+    for (final x in passosDoTerco(misteriosGozosos, comLadainha: true)) {
+      if (x.oracaoId != null) expect(c.porId(x.oracaoId!), isNotNull, reason: x.oracaoId);
+    }
+  });
+
+  testWidgets('Terço guiado avança', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final estado = await tester.runAsync(EstadoApp.iniciar);
+    await tester.pumpWidget(AppOracoes(estado: estado!));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Rezar o Terço'));
+    await tester.pumpAndSettle();
+    expect(find.text('1/79'), findsOneWidget);
+    await tester.tap(find.byTooltip('Próxima'));
+    await tester.pumpAndSettle();
+    expect(find.text('2/79'), findsOneWidget);
+    expect(find.textContaining('Creio em Deus Pai'), findsOneWidget);
   });
 
   testWidgets('abre categoria e oração', (tester) async {

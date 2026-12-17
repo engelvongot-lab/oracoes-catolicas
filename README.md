@@ -70,6 +70,21 @@ Para incluir uma oração, basta acrescentar um item no JSON. Use apenas textos
 tradicionais (domínio público) ou com autorização, e registre a origem em
 `fonte`.
 
+## Terço guiado e lembretes
+
+- **Terço guiado** (`lib/terco.dart`, `lib/telas/terco_guiado.dart`): mostra uma
+  oração por vez, conta as Ave-Marias, escolhe os mistérios do dia e pode ler
+  tudo em voz alta passando sozinho de uma oração para a outra.
+- **Lembretes** (`lib/lembretes.dart`): notificações diárias nos horários
+  escolhidos em Ajustes. Funcionam no Android e no Windows; navegadores não
+  permitem notificações agendadas. No Windows, os lembretes são agendados para
+  os próximos 14 dias e renovados sempre que o app é aberto.
+
+## Ícone
+
+As imagens ficam em `assets/icone/`. Depois de alterá-las, rode
+`dart run flutter_launcher_icons`.
+
 ## Leitura em voz alta
 
 Usa as vozes do próprio sistema (pacote `flutter_tts`). O Latim é lido com a

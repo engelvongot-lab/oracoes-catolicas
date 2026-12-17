@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'leitor.dart';
+import 'lembretes.dart';
 import 'modelos.dart';
 
 /// Como mostrar as orações que têm versão em Latim.
@@ -9,7 +10,7 @@ enum ModoIdioma { portugues, latim, ambos }
 
 /// Estado global do app: conteúdo, preferências e leitor de voz.
 class EstadoApp extends ChangeNotifier {
-  EstadoApp(this.conteudo, this._prefs) {
+  EstadoApp(this.conteudo, this._prefs) : lembretes = ServicoLembretes(_prefs) {
     _favoritos = (_prefs.getStringList('favoritos') ?? const []).toSet();
     modoIdioma = ModoIdioma.values[_prefs.getInt('modoIdioma') ?? 0];
     tema = ThemeMode.values[_prefs.getInt('tema') ?? 0];
@@ -26,6 +27,17 @@ class EstadoApp extends ChangeNotifier {
   final Conteudo conteudo;
   final SharedPreferences _prefs;
   final Leitor leitor = Leitor();
+  final ServicoLembretes lembretes;
+
+  Future<void> alterarLembrete(Lembrete l, {bool? ativo, int? hora, int? minuto}) async {
+    if (ativo == true && !l.ativo) await lembretes.pedirPermissao();
+    l
+      ..ativo = ativo ?? l.ativo
+      ..hora = hora ?? l.hora
+      ..minuto = minuto ?? l.minuto;
+    notifyListeners();
+    await lembretes.salvarEAgendar();
+  }
 
   late Set<String> _favoritos;
   late ModoIdioma modoIdioma;

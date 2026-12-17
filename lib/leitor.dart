@@ -16,6 +16,7 @@ class Leitor extends ChangeNotifier {
   final FlutterTts _tts = FlutterTts();
   bool _pronto = false;
   String? _lendoId;
+  int _geracao = 0;
   double velocidade = 0.45;
 
   /// Id da oração que está sendo lida agora, ou null.
@@ -28,7 +29,8 @@ class Leitor extends ChangeNotifier {
     _tts.setCancelHandler(_terminou);
     _tts.setErrorHandler((_) => _terminou());
     try {
-      await _tts.awaitSpeakCompletion(false);
+      // speak() só termina quando a fala acabar (usado no Terço guiado).
+      await _tts.awaitSpeakCompletion(true);
     } catch (_) {}
   }
 
@@ -50,9 +52,12 @@ class Leitor extends ChangeNotifier {
     return null;
   }
 
-  Future<void> ler(String id, String texto, IdiomaFala idioma) async {
+  /// Lê o texto e só retorna quando a leitura termina. Devolve `true` se foi
+  /// lido até o fim e `false` se foi interrompido por [parar] ou outra leitura.
+  Future<bool> ler(String id, String texto, IdiomaFala idioma) async {
     await _preparar();
     await parar();
+    final geracao = ++_geracao;
     final fala = idioma == IdiomaFala.latim
         ? latimParaItaliano(limparParaFala(texto))
         : limparParaFala(texto);
@@ -60,10 +65,19 @@ class Leitor extends ChangeNotifier {
     await _tts.setSpeechRate(velocidade);
     _lendoId = id;
     notifyListeners();
-    await _tts.speak(fala);
+    try {
+      await _tts.speak(fala);
+    } catch (_) {}
+    final completo = geracao == _geracao && _lendoId == id;
+    if (completo) {
+      _lendoId = null;
+      notifyListeners();
+    }
+    return completo;
   }
 
   Future<void> parar() async {
+    _geracao++;
     if (_lendoId != null) {
       _lendoId = null;
       notifyListeners();

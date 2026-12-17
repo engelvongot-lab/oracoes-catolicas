@@ -1,13 +1,26 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'estado.dart';
+import 'telas/categoria.dart';
 import 'telas/inicio.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final estado = await EstadoApp.iniciar();
   runApp(AppOracoes(estado: estado));
+  void abrir(String id) {
+    final c = estado.conteudo.categoria(id);
+    final nav = chaveNavegador.currentContext;
+    if (c != null && nav != null) abrirCategoria(nav, c);
+  }
+
+  estado.lembretes.aoTocar = abrir;
+  final inicial = await estado.lembretes.iniciar();
+  if (inicial != null) WidgetsBinding.instance.addPostFrameCallback((_) => abrir(inicial));
 }
+
+/// Usada para abrir a categoria quando o usuário toca num lembrete.
+final chaveNavegador = GlobalKey<NavigatorState>();
 
 class AppOracoes extends StatelessWidget {
   const AppOracoes({super.key, required this.estado});
@@ -23,6 +36,10 @@ class AppOracoes extends StatelessWidget {
         builder: (context, _) => MaterialApp(
           title: 'Orações Católicas',
           debugShowCheckedModeBanner: false,
+          navigatorKey: chaveNavegador,
+          locale: const Locale('pt', 'BR'),
+          supportedLocales: const [Locale('pt', 'BR')],
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
           themeMode: estado.tema,
           theme: _tema(Brightness.light),
           darkTheme: _tema(Brightness.dark),

@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../estado.dart';
 import '../leitor.dart';
+import '../lembretes.dart';
 
 class TelaAjustes extends StatelessWidget {
   const TelaAjustes({super.key});
@@ -95,6 +96,32 @@ class TelaAjustes extends StatelessWidget {
             style: tema.textTheme.bodySmall,
           ),
         ),
+        _titulo(context, 'Lembretes de oração'),
+        if (!ServicoLembretes.disponivel)
+          const Padding(
+            padding: EdgeInsets.symmetric(horizontal: 16),
+            child: Text('Os lembretes funcionam no app de Android e de Windows. '
+                'Navegadores não permitem notificações agendadas.'),
+          )
+        else
+          for (final l in estado.lembretes.lembretes)
+            SwitchListTile(
+              value: l.ativo,
+              onChanged: (v) => estado.alterarLembrete(l, ativo: v),
+              title: Text(l.titulo),
+              subtitle: Text(l.horario),
+              secondary: IconButton(
+                tooltip: 'Mudar horário',
+                icon: const Icon(Icons.schedule),
+                onPressed: () async {
+                  final t = await showTimePicker(
+                    context: context,
+                    initialTime: TimeOfDay(hour: l.hora, minute: l.minuto),
+                  );
+                  if (t != null) await estado.alterarLembrete(l, hora: t.hour, minuto: t.minute, ativo: true);
+                },
+              ),
+            ),
         _titulo(context, 'Sobre'),
         const ListTile(
           title: Text('Orações Católicas'),
