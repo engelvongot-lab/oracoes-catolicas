@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:oracoes_catolicas/estado.dart';
@@ -5,6 +7,7 @@ import 'package:oracoes_catolicas/leitor.dart';
 import 'package:oracoes_catolicas/liturgia.dart';
 import 'package:oracoes_catolicas/main.dart';
 import 'package:oracoes_catolicas/modelos.dart';
+import 'package:oracoes_catolicas/sobre.dart';
 import 'package:oracoes_catolicas/terco.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -28,6 +31,12 @@ void main() {
       expect(c.buscar('Pater noster').first.id, 'pai-nosso');
       expect(c.buscar('perdao'), isNotEmpty);
     });
+  });
+
+  test('versão do Sobre igual à do pubspec', () {
+    final pubspec = File('pubspec.yaml').readAsStringSync();
+    final versao = RegExp(r'^version:\s*([^+\s]+)', multiLine: true).firstMatch(pubspec)!.group(1);
+    expect(SobreApp.versao, versao);
   });
 
   test('Latim adaptado para a voz italiana', () {
