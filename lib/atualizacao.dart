@@ -21,8 +21,13 @@ class NovaVersao {
 ///
 /// Só vale para Android e Windows: a versão web (iPhone) já se atualiza sozinha.
 class VerificadorAtualizacao {
-  VerificadorAtualizacao({http.Client? cliente, this.versaoInstalada = SobreApp.versao})
+  VerificadorAtualizacao({http.Client? cliente, this.versaoInstalada = versaoParaComparar})
       : _cliente = cliente ?? http.Client();
+
+  /// Versão usada na comparação. Para testar o aviso, rode o app fingindo ser
+  /// uma versão antiga: `flutter run --dart-define=VERSAO_TESTE=1.0.0`.
+  static const versaoParaComparar =
+      String.fromEnvironment('VERSAO_TESTE', defaultValue: SobreApp.versao);
 
   static const repositorio = 'engelvongot-lab/oracoes-catolicas';
 
@@ -90,7 +95,7 @@ Future<void> mostrarAvisoAtualizacao(BuildContext context, NovaVersao nova) {
       title: const Text('Nova versão disponível'),
       content: Text(
         'A versão ${nova.versao} do Orações Católicas já pode ser baixada. '
-        'Você está com a versão ${SobreApp.versao}.\n\n'
+        'Você está com a versão ${VerificadorAtualizacao.versaoParaComparar}.\n\n'
         '${android ? 'Depois de baixar, abra o arquivo oracoes-catolicas.apk e toque em Atualizar.' : 'Depois de baixar, abra o instalador e siga os passos.'} '
         'Seus favoritos e lembretes continuam salvos.',
       ),
