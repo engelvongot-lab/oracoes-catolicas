@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
+import 'atualizacao.dart';
 import 'estado.dart';
 import 'telas/categoria.dart';
 import 'telas/inicio.dart';
@@ -15,8 +18,20 @@ Future<void> main() async {
   }
 
   estado.lembretes.aoTocar = abrir;
+  // Consulta de versão nova em paralelo, sem esperar os lembretes.
+  unawaited(_avisarSeHouverVersaoNova());
   final inicial = await estado.lembretes.iniciar();
   if (inicial != null) WidgetsBinding.instance.addPostFrameCallback((_) => abrir(inicial));
+}
+
+/// Android e Windows: avisa se há versão nova publicada no GitHub.
+Future<void> _avisarSeHouverVersaoNova() async {
+  final nova = await VerificadorAtualizacao().verificar();
+  final contexto = chaveNavegador.currentContext;
+  debugPrint('Atualização: ${nova == null ? 'sem aviso' : 'mostrando aviso'} (tela pronta: ${contexto != null})');
+  if (nova != null && contexto != null && contexto.mounted) {
+    await mostrarAvisoAtualizacao(contexto, nova);
+  }
 }
 
 /// Usada para abrir a categoria quando o usuário toca num lembrete.

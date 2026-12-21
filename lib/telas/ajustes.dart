@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../estado.dart';
 import '../leitor.dart';
 import '../lembretes.dart';
+import '../atualizacao.dart';
+import '../sobre.dart';
 
 class TelaAjustes extends StatelessWidget {
   const TelaAjustes({super.key});
@@ -124,14 +126,55 @@ class TelaAjustes extends StatelessWidget {
             ),
         _titulo(context, 'Sobre'),
         const ListTile(
-          title: Text('Orações Católicas'),
+          title: Text(SobreApp.nome),
           subtitle: Text(
             'App gratuito e sem anúncios. As orações são textos tradicionais da Igreja; '
             'cada oração indica a sua fonte.',
           ),
         ),
+        const ListTile(
+          leading: Icon(Icons.info_outline),
+          title: Text('Versão'),
+          subtitle: Text(SobreApp.versao),
+        ),
+        if (VerificadorAtualizacao.arquivoDaPlataforma() != null)
+          ListTile(
+            leading: const Icon(Icons.system_update),
+            title: const Text('Procurar atualização'),
+            onTap: () => _procurarAtualizacao(context),
+          ),
+        const ListTile(
+          leading: Icon(Icons.event),
+          title: Text('Data de criação'),
+          subtitle: Text(SobreApp.dataCriacao),
+        ),
+        const ListTile(
+          leading: Icon(Icons.update),
+          title: Text('Última revisão'),
+          subtitle: Text(SobreApp.dataUltimaRevisao),
+        ),
+        const ListTile(
+          leading: Icon(Icons.person_outline),
+          title: Text('Desenvolvedor'),
+          subtitle: Text(SobreApp.desenvolvedor),
+        ),
       ],
     );
+  }
+
+  Future<void> _procurarAtualizacao(BuildContext context) async {
+    final mensagens = ScaffoldMessenger.of(context);
+    mensagens.showSnackBar(const SnackBar(content: Text('Procurando atualização...')));
+    final nova = await VerificadorAtualizacao().verificar();
+    if (!context.mounted) return;
+    mensagens.hideCurrentSnackBar();
+    if (nova != null) {
+      await mostrarAvisoAtualizacao(context, nova);
+    } else {
+      mensagens.showSnackBar(const SnackBar(
+        content: Text('Nenhuma versão nova encontrada (ou sem conexão com a internet).'),
+      ));
+    }
   }
 
   Widget _titulo(BuildContext context, String t) => Padding(

@@ -1,10 +1,17 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:oracoes_catolicas/atualizacao.dart';
 import 'package:oracoes_catolicas/estado.dart';
 import 'package:oracoes_catolicas/leitor.dart';
 import 'package:oracoes_catolicas/liturgia.dart';
 import 'package:oracoes_catolicas/main.dart';
 import 'package:oracoes_catolicas/modelos.dart';
+import 'package:oracoes_catolicas/sobre.dart';
 import 'package:oracoes_catolicas/terco.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -28,6 +35,58 @@ void main() {
       expect(c.buscar('Pater noster').first.id, 'pai-nosso');
       expect(c.buscar('perdao'), isNotEmpty);
     });
+  });
+
+  group('aviso de atualização', () {
+    test('compara versões', () {
+      expect(versaoMaisNova('1.1.4', '1.1.3'), isTrue);
+      expect(versaoMaisNova('1.2', '1.1.9'), isTrue);
+      expect(versaoMaisNova('1.10.0', '1.9.0'), isTrue);
+      expect(versaoMaisNova('1.1.3', '1.1.3'), isFalse);
+      expect(versaoMaisNova('1.1.2', '1.1.3'), isFalse);
+    });
+
+    VerificadorAtualizacao verificador(String tag, List<String> arquivos, {int status = 200}) =>
+        VerificadorAtualizacao(
+          versaoInstalada: '1.1.3',
+          cliente: MockClient((req) async {
+            expect(req.url.path, '/repos/engelvongot-lab/oracoes-catolicas/releases/latest');
+            return http.Response(
+              jsonEncode({
+                'tag_name': tag,
+                'assets': [
+                  for (final a in arquivos)
+                    {'name': a, 'browser_download_url': 'https://github.com/x/releases/download/$tag/$a'},
+                ],
+              }),
+              status,
+            );
+          }),
+        );
+
+    test('avisa quando há versão nova com o arquivo da plataforma', () async {
+      final nova = await verificador('v1.2.0', ['oracoes-catolicas.apk'])
+          .verificar(arquivo: 'oracoes-catolicas.apk');
+      expect(nova?.versao, '1.2.0');
+      expect(nova?.linkDownload.toString(), endsWith('/v1.2.0/oracoes-catolicas.apk'));
+    });
+
+    test('não avisa sem versão nova, sem o arquivo ou com erro', () async {
+      const apk = 'oracoes-catolicas.apk';
+      expect(await verificador('v1.1.3', [apk]).verificar(arquivo: apk), isNull);
+      expect(await verificador('v1.2.0', ['outro.zip']).verificar(arquivo: apk), isNull);
+      expect(await verificador('v1.2.0', [apk], status: 404).verificar(arquivo: apk), isNull);
+      final semInternet = VerificadorAtualizacao(
+        cliente: MockClient((_) => throw http.ClientException('sem rede')),
+      );
+      expect(await semInternet.verificar(arquivo: apk), isNull);
+    });
+  });
+
+  test('versão do Sobre igual à do pubspec', () {
+    final pubspec = File('pubspec.yaml').readAsStringSync();
+    final versao = RegExp(r'^version:\s*([^+\s]+)', multiLine: true).firstMatch(pubspec)!.group(1);
+    expect(SobreApp.versao, versao);
   });
 
   test('Latim adaptado para a voz italiana', () {
@@ -100,5 +159,23 @@ void main() {
     await tester.tap(find.byIcon(Icons.star_outline));
     await tester.pumpAndSettle();
     expect(estado.ehFavorita('benedic-domine'), isTrue);
+  });
+
+  testWidgets('mostra o aviso de nova versão sobre a tela inicial', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final estado = await tester.runAsync(EstadoApp.iniciar);
+    await tester.pumpWidget(AppOracoes(estado: estado!));
+    await tester.pumpAndSettle();
+
+    mostrarAvisoAtualizacao(
+      chaveNavegador.currentContext!,
+      NovaVersao('9.9.9', Uri.parse('https://example.com/a.apk')),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Nova versão disponível'), findsOneWidget);
+    expect(find.textContaining('9.9.9'), findsOneWidget);
+    await tester.tap(find.text('Agora não'));
+    await tester.pumpAndSettle();
+    expect(find.text('Nova versão disponível'), findsNothing);
   });
 }
