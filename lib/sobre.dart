@@ -7,5 +7,5 @@ class SobreApp {
   static const versao = '1.1.3';
   static const dataCriacao = '17/12/2026';
   static const dataUltimaRevisao = '21/12/2026';
-  static const desenvolvedor = 'Klebão';
+  static const desenvolvedor = 'Kleber Messias';
 }
