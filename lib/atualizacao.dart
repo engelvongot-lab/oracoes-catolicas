@@ -55,7 +55,10 @@ class VerificadorAtualizacao {
         Uri.https('api.github.com', '/repos/$repositorio/releases/latest'),
         headers: const {'Accept': 'application/vnd.github+json'},
       ).timeout(const Duration(seconds: 10));
-      if (resposta.statusCode != 200) return null;
+      if (resposta.statusCode != 200) {
+        debugPrint('Atualização: GitHub respondeu ${resposta.statusCode}');
+        return null;
+      }
       final dados = jsonDecode(resposta.body) as Map<String, dynamic>;
       final versao = (dados['tag_name'] as String? ?? '').replaceFirst(RegExp('^v'), '');
       if (!versaoMaisNova(versao, versaoInstalada)) return null;
@@ -64,9 +67,11 @@ class VerificadorAtualizacao {
       final assets = (dados['assets'] as List? ?? const []).cast<Map<String, dynamic>>();
       final asset = assets.where((a) => a['name'] == arquivo).firstOrNull;
       final link = asset?['browser_download_url'] as String?;
+      debugPrint('Atualização: última versão $versao, instalada $versaoInstalada, arquivo ${link ?? 'ausente'}');
       if (link == null) return null;
       return NovaVersao(versao, Uri.parse(link));
-    } catch (_) {
+    } catch (e) {
+      debugPrint('Atualização: não foi possível consultar ($e)');
       return null; // sem internet ou resposta inesperada: não avisa
     }
   }

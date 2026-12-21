@@ -160,4 +160,22 @@ void main() {
     await tester.pumpAndSettle();
     expect(estado.ehFavorita('benedic-domine'), isTrue);
   });
+
+  testWidgets('mostra o aviso de nova versão sobre a tela inicial', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    final estado = await tester.runAsync(EstadoApp.iniciar);
+    await tester.pumpWidget(AppOracoes(estado: estado!));
+    await tester.pumpAndSettle();
+
+    mostrarAvisoAtualizacao(
+      chaveNavegador.currentContext!,
+      NovaVersao('9.9.9', Uri.parse('https://example.com/a.apk')),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Nova versão disponível'), findsOneWidget);
+    expect(find.textContaining('9.9.9'), findsOneWidget);
+    await tester.tap(find.text('Agora não'));
+    await tester.pumpAndSettle();
+    expect(find.text('Nova versão disponível'), findsNothing);
+  });
 }
