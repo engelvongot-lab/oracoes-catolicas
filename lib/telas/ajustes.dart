@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../estado.dart';
 import '../leitor.dart';
 import '../lembretes.dart';
+import '../atualizacao.dart';
 import '../sobre.dart';
 
 class TelaAjustes extends StatelessWidget {
@@ -136,6 +137,12 @@ class TelaAjustes extends StatelessWidget {
           title: Text('Versão'),
           subtitle: Text(SobreApp.versao),
         ),
+        if (VerificadorAtualizacao.arquivoDaPlataforma() != null)
+          ListTile(
+            leading: const Icon(Icons.system_update),
+            title: const Text('Procurar atualização'),
+            onTap: () => _procurarAtualizacao(context),
+          ),
         const ListTile(
           leading: Icon(Icons.event),
           title: Text('Data de criação'),
@@ -153,6 +160,21 @@ class TelaAjustes extends StatelessWidget {
         ),
       ],
     );
+  }
+
+  Future<void> _procurarAtualizacao(BuildContext context) async {
+    final mensagens = ScaffoldMessenger.of(context);
+    mensagens.showSnackBar(const SnackBar(content: Text('Procurando atualização...')));
+    final nova = await VerificadorAtualizacao().verificar();
+    if (!context.mounted) return;
+    mensagens.hideCurrentSnackBar();
+    if (nova != null) {
+      await mostrarAvisoAtualizacao(context, nova);
+    } else {
+      mensagens.showSnackBar(const SnackBar(
+        content: Text('Nenhuma versão nova encontrada (ou sem conexão com a internet).'),
+      ));
+    }
   }
 
   Widget _titulo(BuildContext context, String t) => Padding(
